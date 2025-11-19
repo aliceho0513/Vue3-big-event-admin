@@ -66,7 +66,7 @@ const onDeleteArticle = async (row) => {
     type: 'warning'
   })
   await artDelService(row.id)
-  ElMessage.success('删除成功')
+  ElMessage.success('删除成功了')
   // 重新渲染列表
   getArticelList()
 }
